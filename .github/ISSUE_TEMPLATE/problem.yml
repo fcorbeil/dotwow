@@ -1,0 +1,43 @@
+name: Report a problem
+description: Something does not work as expected.
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Please do **not** write personal information: this page is public.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Xbox
+        - Windows
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what you saw.
+    validations:
+      required: true
+  - type: dropdown
+    id: table
+    attributes:
+      label: Table
+      options:
+        - MUSHROOM
+        - ORBIT
+        - CARNIVAL
+        - VOLCANO
+        - NITRO
+        - Menus or settings
+  - type: dropdown
+    id: input
+    attributes:
+      label: Playing with
+      options:
+        - Controller
+        - Keyboard
+        - Mouse or touch
